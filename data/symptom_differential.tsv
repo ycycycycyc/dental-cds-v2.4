@@ -1,0 +1,144 @@
+symptom_id	name_en	name_cn	candidate_dx_id	weight
+SY-spontaneous_pain	Spontaneous pain (no trigger)	自发痛 (无诱因)	DX-K04.01	0.9
+SY-spontaneous_pain	Spontaneous pain (no trigger)	自发痛 (无诱因)	DX-K04.02	0.9
+SY-spontaneous_pain	Spontaneous pain (no trigger)	自发痛 (无诱因)	DX-K04.4	0.7
+SY-spontaneous_pain	Spontaneous pain (no trigger)	自发痛 (无诱因)	DX-K04.7	0.9
+SY-nocturnal_pain	Nocturnal pain / worse at night	夜间痛/夜间加重	DX-K04.01	0.95
+SY-nocturnal_pain	Nocturnal pain / worse at night	夜间痛/夜间加重	DX-K04.02	0.8
+SY-nocturnal_pain	Nocturnal pain / worse at night	夜间痛/夜间加重	DX-K04.4	0.5
+SY-cold_brief	Brief cold sensitivity (<30s)	短暂冷敏感 (<30秒)	DX-K04.00	0.9
+SY-cold_lingering	Lingering cold pain (>30s)	冷刺激持续痛 (>30秒)	DX-K04.01	0.9
+SY-cold_lingering	Lingering cold pain (>30s)	冷刺激持续痛 (>30秒)	DX-K04.02	0.6
+SY-cold_relieves	Cold relieves pain (paradoxical)	冷刺激可缓解疼痛 (反常)	DX-K04.02	0.95
+SY-percussion_severe	Severe pain on percussion / biting	叩痛/咬合痛剧烈	DX-K04.4	0.95
+SY-percussion_severe	Severe pain on percussion / biting	叩痛/咬合痛剧烈	DX-K04.7	0.9
+SY-percussion_severe	Severe pain on percussion / biting	叩痛/咬合痛剧烈	DX-K04.02	0.6
+SY-tooth_feels_high	Tooth feels 'high' / extruded	患牙浮起感/伸长感	DX-K04.4	0.9
+SY-tooth_feels_high	Tooth feels 'high' / extruded	患牙浮起感/伸长感	DX-K04.7	0.7
+SY-swelling	Localised swelling	局部肿胀	DX-K04.7	0.95
+SY-swelling	Localised swelling	局部肿胀	DX-K04.6	0.4
+SY-sinus_tract	Sinus tract / gum boil / parulis	窦道/牙龈瘘管/牙龈疖	DX-K04.6	0.99
+SY-fever	Fever / systemic illness	发热/全身症状	DX-K04.7	0.8
+SY-no_vitality_response	No response to vitality test	活力测试无反应	DX-K04.1	0.95
+SY-no_vitality_response	No response to vitality test	活力测试无反应	DX-K04.5	0.7
+SY-no_vitality_response	No response to vitality test	活力测试无反应	DX-K04.6	0.7
+SY-no_vitality_response	No response to vitality test	活力测试无反应	DX-K04.7	0.6
+SY-asymptomatic_radiolucency	Asymptomatic periapical radiolucency on X-ray	X线无症状根尖透射影	DX-K04.5	0.95
+SY-asymptomatic_radiolucency	Asymptomatic periapical radiolucency on X-ray	X线无症状根尖透射影	DX-K04.6	0.4
+SY-visible_cavity	Visible carious cavity	肉眼可见龋洞	DX-K02.1	0.9
+SY-visible_cavity	Visible carious cavity	肉眼可见龋洞	DX-K02.7	0.6
+SY-white_spot	White-spot lesion (no cavitation)	白斑病变 (无龋洞)	DX-K02.0	0.95
+SY-white_spot	White-spot lesion (no cavitation)	白斑病变 (无龋洞)	DX-K02.51	0.7
+SY-cold_sweet_brief	Brief pain to cold or sweet	对冷/甜短暂痛	DX-K02.1	0.7
+SY-cold_sweet_brief	Brief pain to cold or sweet	对冷/甜短暂痛	DX-K04.00	0.7
+SY-food_impaction	Food impaction / catches floss	食物嵌塞/牙线挂线	DX-K02.1	0.7
+SY-discoloured_brown_shiny	Hard, brown/dark, shiny lesion	硬质、深褐色、光泽病损	DX-K02.3	0.95
+SY-recession_exposed_root	Gingival recession with exposed root surface lesion	牙龈退缩伴根面暴露病损	DX-K02.7	0.95
+SY-bleeding_gums	Bleeding gums (when brushing/probing)	牙龈出血（刷牙/探诊时）	DX-K05.10	0.85
+SY-bleeding_gums	Bleeding gums (when brushing/probing)	牙龈出血（刷牙/探诊时）	DX-K05.30	0.6
+SY-bleeding_gums	Bleeding gums (when brushing/probing)	牙龈出血（刷牙/探诊时）	DX-K05.31	0.6
+SY-bleeding_gums	Bleeding gums (when brushing/probing)	牙龈出血（刷牙/探诊时）	DX-K05.20	0.5
+SY-loose_teeth	Loose teeth / mobility	牙齿松动	DX-K05.31	0.85
+SY-loose_teeth	Loose teeth / mobility	牙齿松动	DX-K05.30	0.6
+SY-gum_recession	Visible gum recession	肉眼可见牙龈退缩	DX-K06.0	0.95
+SY-gum_recession	Visible gum recession	肉眼可见牙龈退缩	DX-K05.31	0.5
+SY-gum_recession	Visible gum recession	肉眼可见牙龈退缩	DX-K02.7	0.4
+SY-gum_swelling_localised	Localised gum swelling (single area)	局限性牙龈肿胀（单一部位）	DX-K05.20	0.9
+SY-gum_swelling_localised	Localised gum swelling (single area)	局限性牙龈肿胀（单一部位）	DX-K04.7	0.4
+SY-gum_overgrowth	Gum overgrowth / enlargement	牙龈增生/过度生长	DX-K06.1	0.95
+SY-gum_overgrowth	Gum overgrowth / enlargement	牙龈增生/过度生长	DX-K05.11	0.4
+SY-bad_breath	Persistent halitosis (bad breath)	持续性口臭	DX-K05.30	0.5
+SY-bad_breath	Persistent halitosis (bad breath)	持续性口臭	DX-K05.31	0.6
+SY-bad_breath	Persistent halitosis (bad breath)	持续性口臭	DX-K05.20	0.4
+SY-pus_from_gum	Pus discharge from gum margin	牙龈缘溢脓	DX-K05.20	0.9
+SY-pus_from_gum	Pus discharge from gum margin	牙龈缘溢脓	DX-K05.31	0.5
+SY-recurrent_ulcers	Recurrent painful oral ulcers (recur every few weeks/months)	复发性口腔疼痛性溃疡（每数周/数月复发）	DX-K12.0	0.95
+SY-recurrent_ulcers	Recurrent painful oral ulcers (recur every few weeks/months)	复发性口腔疼痛性溃疡（每数周/数月复发）	DX-K13.72	0.4
+SY-persistent_white_patch	Persistent white patch (does not rub off)	持续性白色斑块（不可擦除）	DX-K13.21	0.95
+SY-persistent_white_patch	Persistent white patch (does not rub off)	持续性白色斑块（不可擦除）	DX-K13.72	0.4
+SY-persistent_white_patch	Persistent white patch (does not rub off)	持续性白色斑块（不可擦除）	DX-K13.5	0.3
+SY-persistent_red_patch	Persistent red patch (no clear cause)	持续性红色斑块（无明确病因）	DX-K13.71	0.98
+SY-persistent_red_patch	Persistent red patch (no clear cause)	持续性红色斑块（无明确病因）	DX-K13.72	0.4
+SY-non_healing_ulcer	Non-healing oral ulcer (≥ 2 weeks)	口腔溃疡不愈合（≥2周）	DX-K13.71	0.6
+SY-non_healing_ulcer	Non-healing oral ulcer (≥ 2 weeks)	口腔溃疡不愈合（≥2周）	DX-K13.21	0.5
+SY-non_healing_ulcer	Non-healing oral ulcer (≥ 2 weeks)	口腔溃疡不愈合（≥2周）	DX-K13.5	0.4
+SY-non_healing_ulcer	Non-healing oral ulcer (≥ 2 weeks)	口腔溃疡不愈合（≥2周）	DX-K13.72	0.3
+SY-restricted_mouth_opening	Progressive restricted mouth opening (trismus, not acute)	进行性张口受限（非急性）	DX-K13.5	0.9
+SY-burning_mucosa	Burning sensation in oral mucosa	口腔黏膜灼烧感	DX-K13.5	0.7
+SY-burning_mucosa	Burning sensation in oral mucosa	口腔黏膜灼烧感	DX-K13.72	0.5
+SY-burning_mucosa	Burning sensation in oral mucosa	口腔黏膜灼烧感	DX-K12.3	0.5
+SY-lacy_white_pattern	Lacy white pattern on cheek mucosa (Wickham's striae)	颊黏膜蕾丝状白纹（Wickham纹）	DX-K13.72	0.95
+SY-angular_lip_cracks	Cracks / soreness at corners of mouth	口角皲裂/疼痛	DX-K13.0	0.95
+SY-recent_chemo_or_xrt	Recent chemotherapy or head/neck radiation	近期化疗或头颈部放疗	DX-K12.3	0.95
+SY-induration	Indurated (firm) area in oral mucosa	口腔黏膜硬结	DX-K13.71	0.7
+SY-induration	Indurated (firm) area in oral mucosa	口腔黏膜硬结	DX-K13.21	0.6
+SY-induration	Indurated (firm) area in oral mucosa	口腔黏膜硬结	DX-K13.5	0.4
+SY-unerupted_past_age	Tooth has not erupted past expected age	牙齿超过预期年龄仍未萌出	DX-K01.1	0.7
+SY-unerupted_past_age	Tooth has not erupted past expected age	牙齿超过预期年龄仍未萌出	DX-K01.0	0.5
+SY-pericoronitis_pain	Pain + swelling around partially erupted tooth (pericoronitis)	部分萌出牙周围疼痛+肿胀（冠周炎）	DX-K01.1	0.85
+SY-pericoronitis_pain	Pain + swelling around partially erupted tooth (pericoronitis)	部分萌出牙周围疼痛+肿胀（冠周炎）	DX-K05.20	0.6
+SY-trauma_recent	Recent dental trauma (fall, collision, sport injury, etc.)	近期牙外伤（跌倒、撞击、运动伤等）	DX-S03.2-AVUL	0.7
+SY-trauma_recent	Recent dental trauma (fall, collision, sport injury, etc.)	近期牙外伤（跌倒、撞击、运动伤等）	DX-S03.2-LUX-MOD	0.7
+SY-trauma_recent	Recent dental trauma (fall, collision, sport injury, etc.)	近期牙外伤（跌倒、撞击、运动伤等）	DX-S02.5-CR-COMP	0.7
+SY-trauma_recent	Recent dental trauma (fall, collision, sport injury, etc.)	近期牙外伤（跌倒、撞击、运动伤等）	DX-S02.5-CR-UNCOMP	0.6
+SY-trauma_recent	Recent dental trauma (fall, collision, sport injury, etc.)	近期牙外伤（跌倒、撞击、运动伤等）	DX-S03.2-LUX-MILD	0.6
+SY-trauma_recent	Recent dental trauma (fall, collision, sport injury, etc.)	近期牙外伤（跌倒、撞击、运动伤等）	DX-S03.2-LUX-SEV	0.5
+SY-trauma_recent	Recent dental trauma (fall, collision, sport injury, etc.)	近期牙外伤（跌倒、撞击、运动伤等）	DX-S02.5-ROOT	0.5
+SY-trauma_recent	Recent dental trauma (fall, collision, sport injury, etc.)	近期牙外伤（跌倒、撞击、运动伤等）	DX-S02.5-CR-ROOT	0.5
+SY-tooth_missing_after_trauma	Tooth completely out of socket after trauma (avulsed)	外伤后牙齿完全脱出牙槽窝	DX-S03.2-AVUL	0.99
+SY-tooth_displaced	Tooth visibly displaced after trauma (not avulsed)	外伤后牙齿明显移位（但未完全脱出）	DX-S03.2-LUX-MOD	0.9
+SY-tooth_displaced	Tooth visibly displaced after trauma (not avulsed)	外伤后牙齿明显移位（但未完全脱出）	DX-S03.2-LUX-SEV	0.7
+SY-tooth_chipped	Visible chipped tooth or fractured edge	可见牙齿崩缺或折断面	DX-S02.5-CR-UNCOMP	0.85
+SY-tooth_chipped	Visible chipped tooth or fractured edge	可见牙齿崩缺或折断面	DX-S02.5-CR-COMP	0.6
+SY-tooth_chipped	Visible chipped tooth or fractured edge	可见牙齿崩缺或折断面	DX-S02.5-CR-ROOT	0.4
+SY-jaw_pain_chronic	Chronic jaw/face pain (≥3 months, not from a specific tooth)	慢性颌面疼痛 (≥3 个月，无明确牙源性)	DX-M26.6-MYO	0.85
+SY-jaw_pain_chronic	Chronic jaw/face pain (≥3 months, not from a specific tooth)	慢性颌面疼痛 (≥3 个月，无明确牙源性)	DX-M26.6-ARTHR	0.7
+SY-jaw_pain_chronic	Chronic jaw/face pain (≥3 months, not from a specific tooth)	慢性颌面疼痛 (≥3 个月，无明确牙源性)	DX-M26.6-DDWOR	0.5
+SY-jaw_clicking	Jaw clicking / popping sounds when opening	张口时颌部弹响 / 弹拨声	DX-M26.6-DDWR	0.95
+SY-jaw_clicking	Jaw clicking / popping sounds when opening	张口时颌部弹响 / 弹拨声	DX-M26.6-ARTHR	0.3
+SY-jaw_locked	Jaw locked / cannot open fully	颌部卡住 / 不能完全张口	DX-M26.6-DDWOR	0.95
+SY-bruxism_signs	Morning jaw stiffness / tooth wear / partner reports nighttime grinding	晨起颌僵硬 / 牙磨损 / 配偶报告夜间磨牙声	DX-K07.6-PARAFUNC	0.9
+SY-bruxism_signs	Morning jaw stiffness / tooth wear / partner reports nighttime grinding	晨起颌僵硬 / 牙磨损 / 配偶报告夜间磨牙声	DX-M26.6-MYO	0.5
+SY-limited_mouth_opening	Limited mouth opening (cannot open >2 fingers)	张口受限（不能张开 >2 指）	DX-M26.6-DDWOR	0.8
+SY-limited_mouth_opening	Limited mouth opening (cannot open >2 fingers)	张口受限（不能张开 >2 指）	DX-K13.5	0.6
+SY-limited_mouth_opening	Limited mouth opening (cannot open >2 fingers)	张口受限（不能张开 >2 指）	DX-K05.20	0.3
+SY-trauma_pulp_visible	Pink/red tissue visible at fracture site (exposed pulp)	折断面可见粉红/红色组织（露髓）	DX-S02.5-CR-COMP	0.95
+SY-tooth_on_xray_only	Tooth visible only on radiograph, not in oral cavity	X线可见，口腔内不可见的牙齿	DX-K01.1	0.8
+SY-tooth_on_xray_only	Tooth visible only on radiograph, not in oral cavity	X线可见，口腔内不可见的牙齿	DX-K01.0	0.6
+SY-crooked_teeth	Crooked, crowded, or rotated teeth	牙齿不齐、拥挤、扭转	DX-K07.2-I	0.7
+SY-crooked_teeth	Crooked, crowded, or rotated teeth	牙齿不齐、拥挤、扭转	DX-K07.3-LOCAL	0.4
+SY-overjet_excess	Upper front teeth protrude noticeably (large overjet)	上前牙明显前突 (大覆盖)	DX-K07.2-II	0.85
+SY-overjet_excess	Upper front teeth protrude noticeably (large overjet)	上前牙明显前突 (大覆盖)	DX-K07.0-SKEL	0.5
+SY-underbite	Lower front teeth in front of upper (anterior crossbite / underbite)	下前牙位于上前牙之前 (前牙反颌/地包天)	DX-K07.2-III	0.9
+SY-underbite	Lower front teeth in front of upper (anterior crossbite / underbite)	下前牙位于上前牙之前 (前牙反颌/地包天)	DX-K07.0-SKEL	0.6
+SY-underbite	Lower front teeth in front of upper (anterior crossbite / underbite)	下前牙位于上前牙之前 (前牙反颌/地包天)	DX-K07.3-LOCAL	0.3
+SY-mouth_breathing	Habitual mouth breathing or open-mouth posture	习惯性口呼吸或张口姿势	DX-K07.5-FUNC	0.7
+SY-thumb_sucking_persistent	Persistent thumb sucking beyond age 4	4 岁以上仍吮指	DX-K07.5-FUNC	0.85
+SY-snoring_witnessed_apnea	Snoring with witnessed sleep apnea	鼾症伴目击的睡眠呼吸暂停	DX-K07.5-FUNC	0.7
+SY-cleft_lip_palate	Cleft lip and/or palate present	存在唇裂和/或腭裂	DX-K07.8-CLEFT	0.98
+SY-missing_tooth_single	Single missing tooth (one isolated gap)	单颗牙缺失 (一处孤立缺牙)	DX-K08.1-SINGLE	0.95
+SY-missing_teeth_multiple	Multiple adjacent teeth missing	多颗相邻牙缺失	DX-K08.1-MULTI	0.95
+SY-fully_edentulous	Fully edentulous (no remaining teeth in arch)	全口无牙 (单颌或双颌)	DX-K08.1-COMPLETE	0.98
+SY-severe_post_extraction_pain	Severe throbbing pain 2–4 days after tooth extraction, empty socket	拔牙后 2–4 天剧烈搏动性疼痛，牙槽窝空虚	DX-K10.3	0.95
+SY-loose_implant	Loose or mobile dental implant	种植体松动	DX-K08.1-SINGLE	0.5
+SY-tooth_wear_visible	Visible tooth wear (flattening, cupping, V-shaped notches)	可见牙磨损 (扁平化、杯状凹陷、V 形缺损)	DX-K03.0	0.6
+SY-tooth_wear_visible	Visible tooth wear (flattening, cupping, V-shaped notches)	可见牙磨损 (扁平化、杯状凹陷、V 形缺损)	DX-K03.1	0.5
+SY-tooth_wear_visible	Visible tooth wear (flattening, cupping, V-shaped notches)	可见牙磨损 (扁平化、杯状凹陷、V 形缺损)	DX-K03.2	0.6
+SY-sharp_bite_pain_release	Sharp pain on biting AND on release (specific to cracked tooth)	咬合**与松咬**时的锐痛 (隐裂牙特征)	DX-K03.81	0.92
+SY-acid_exposure	Frequent acid exposure (GERD, dietary, vomiting)	频繁酸接触 (胃食管反流、饮食、呕吐)	DX-K03.2	0.85
+SY-burning_tongue_chronic	Chronic burning of tongue or mouth without visible lesion	舌或口腔慢性灼烧感，无可见病损	DX-K14.6	0.92
+SY-burning_tongue_chronic	Chronic burning of tongue or mouth without visible lesion	舌或口腔慢性灼烧感，无可见病损	DX-K14.0	0.3
+SY-migratory_red_patches	Red patches on tongue that change pattern over days/weeks	舌部红斑形态在数日至数周内变化	DX-K14.1	0.95
+SY-black_hairy_tongue_appearance	Hairy / discolored (black, brown) tongue surface	舌表面毛发样 / 着色 (黑、棕)	DX-K14.3	0.95
+SY-mottled_enamel	White or brown opacities / mottling on enamel	釉质白色或棕色斑驳	DX-K00.3	0.7
+SY-mottled_enamel	White or brown opacities / mottling on enamel	釉质白色或棕色斑驳	DX-K00.4-MIH	0.65
+SY-missing_permanent_tooth_developmentally	Permanent tooth never erupted, no extraction history	恒牙未萌出且无拔牙史	DX-K00.0-HYPO	0.85
+SY-extra_tooth_visible	Extra tooth visible in arch or on radiograph	牙弓内或影像可见多生牙	DX-K00.1	0.95
+SY-jaw_radiolucency_incidental	Incidental radiolucency in jaw on panoramic X-ray	全景片偶然发现颌骨透射影	DX-K04.8-RADICULAR	0.5
+SY-jaw_radiolucency_incidental	Incidental radiolucency in jaw on panoramic X-ray	全景片偶然发现颌骨透射影	DX-K09.0-DENTIGEROUS	0.45
+SY-jaw_radiolucency_incidental	Incidental radiolucency in jaw on panoramic X-ray	全景片偶然发现颌骨透射影	DX-K09.0-OKC	0.4
+SY-bluish_swelling_lip_or_floor	Bluish fluctuant swelling on lip / floor of mouth	唇 / 口底蓝色波动感肿胀	DX-K11.6	0.85
+SY-bluish_swelling_lip_or_floor	Bluish fluctuant swelling on lip / floor of mouth	唇 / 口底蓝色波动感肿胀	DX-K11.8-RANULA	0.7
+SY-dry_mouth_subjective	Subjective dry mouth (difficulty swallowing, sticky mouth)	主观口干 (吞咽困难、口腔粘腻)	DX-K11.7	0.92
+SY-meal_time_gland_swelling	Salivary gland swelling at mealtimes, resolves between meals	唾液腺进餐时肿胀，餐间消退	DX-K11.5	0.95
+SY-purulent_duct_discharge	Purulent discharge from salivary duct + fever	唾液腺导管脓性分泌 + 发热	DX-K11.2	0.95

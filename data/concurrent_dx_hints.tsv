@@ -1,0 +1,41 @@
+source_dx	concurrent_dx	reason_en	reason_cn
+DX-K02.1	DX-K04.00	Deep caries with brief cold sensitivity may have concurrent reversible pulpitis	深龋伴短暂冷敏感可能并存可复性牙髓炎
+DX-K02.1	DX-K04.01	If the lesion progresses to pulpal involvement, K04.01 becomes the primary diagnosis	若病损进展至牙髓受累，K04.01成为主要诊断
+DX-K04.00	DX-K02.1	Reversible pulpitis is almost always secondary to caries — document the caries lesion too	可复性牙髓炎几乎总是继发于龋——同时记录龋损
+DX-K04.01	DX-K02.1	Document the underlying caries lesion that caused the pulpitis	记录引起牙髓炎的原发龋损
+DX-K04.1	DX-K04.5	Pulp necrosis is typically followed by periapical involvement; check periapical X-ray	牙髓坏死后常有根尖周受累；建议查根尖片
+DX-K04.1	DX-K02.1	Document the originating caries lesion if present	如存在原发龋损，应同时记录
+DX-K04.5	DX-K04.1	Chronic apical periodontitis implies a non-vital pulp — document pulp necrosis as concurrent	慢性根尖周炎提示牙髓无活力——应同时记录牙髓坏死
+DX-K04.6	DX-K04.1	Sinus drainage implies non-vital pulp	窦道引流提示牙髓无活力
+DX-K04.6	DX-K04.5	Often associated with chronic apical periodontitis	常并存慢性根尖周炎
+DX-K04.7	DX-K04.1	Acute apical abscess implies non-vital pulp	急性根尖脓肿提示牙髓无活力
+DX-K02.7	DX-K06.0	Root caries usually accompanies gingival recession — document the recession	根面龋常伴牙龈退缩——记录退缩
+DX-K02.7	DX-K05.30	Recession + root caries is often a marker of periodontitis history	退缩+根面龋常提示既往牙周炎史
+DX-K05.30	DX-K02.7	Exposed roots from periodontitis are susceptible to root caries — examine	牙周炎导致的根面暴露易发根面龋——检查
+DX-K05.30	DX-K06.0	Periodontitis often presents with concomitant gingival recession	牙周炎常伴牙龈退缩
+DX-K05.31	DX-K02.7	Generalised exposed roots — high root-caries risk	广泛根面暴露——根面龋风险高
+DX-K05.31	DX-K06.0	Generalised recession typically accompanies generalised periodontitis	广泛性退缩常伴广泛性牙周炎
+DX-K05.20	DX-K05.30	Periodontal abscess usually arises in pre-existing chronic periodontitis — document underlying disease	牙周脓肿常在既存慢性牙周炎基础上发生——记录基础疾病
+DX-K05.20	DX-K05.31	Same — generalised form if widespread disease present	同上——如全口受累记录广泛性
+DX-K06.0	DX-K02.7	Recession exposes root surface — examine for caries	退缩暴露根面——检查根面龋
+DX-K01.1	DX-K05.20	Pericoronitis around partially erupted impacted tooth is essentially a localized perio abscess — document if pus / systemic signs present	部分萌出阻生牙周围的冠周炎本质上是局限性牙周脓肿——如有溢脓/全身症状应同时记录
+DX-K01.1	DX-K09.0	Dentigerous cyst can form around the crown of an impacted tooth — check CBCT for radiolucent lesion (K09.0 not yet modeled in v2)	阻生牙冠周可形成含牙囊肿——CBCT 检查透射影变（K09.0 在 v2 中尚未建模）
+DX-S03.2-LUX-MOD	DX-S02.5-CR-UNCOMP	Lateral luxation frequently co-occurs with crown fracture — examine carefully	侧方脱位常合并冠折——仔细检查
+DX-S03.2-LUX-MOD	DX-S02.5-CR-COMP	If crown fracture exposed pulp during luxation, both diagnoses apply	外伤致冠折露髓时，两项诊断都要记录
+DX-S03.2-AVUL	DX-S02.5-CR-UNCOMP	Avulsion often accompanied by fracture of adjacent teeth	撕脱常伴邻牙折断
+DX-S02.5-CR-COMP	DX-K04.01	If pulp is exposed for >hours OR the patient delays treatment, irreversible pulpitis may develop — re-assess	露髓时间过长或患者延误就诊，可能发展为不可复性牙髓炎——重新评估
+DX-M26.6-MYO	DX-K07.6-PARAFUNC	Parafunctional habits commonly drive masticatory muscle pain — assess for bruxism/clenching	异常咀嚼习惯常驱动咀嚼肌痛——评估磨牙/紧咬牙
+DX-K07.6-PARAFUNC	DX-M26.6-MYO	Chronic parafunctional load commonly produces secondary myofascial pain	长期异常咀嚼负荷常继发肌筋膜痛
+DX-K07.6-PARAFUNC	DX-K03	Generalized tooth wear (K03.0 attrition) is a common consequence; document tooth-wear severity (K03 chapter not yet modeled in v2)	广泛牙磨损（K03.0 attrition）是常见后果；记录磨损程度（K03 章节在 v2 中尚未建模）
+DX-M26.6-DDWR	DX-M26.6-MYO	DDWR often coexists with masticatory muscle pain — both may need treatment	DDWR 常与咀嚼肌痛并存——可能两者都需处理
+DX-K13.21	DX-K13.71	Examine the surrounding mucosa carefully — any red component (mixed erythroleukoplakia) is a much higher-risk lesion	仔细检查周围黏膜——伴红色成分（混合性红白斑）为更高危病变
+DX-K13.21	DX-K13.5	Check for areca/betel use and trismus — submucous fibrosis often coexists in Asian populations	询问槟榔使用史并查张口度——亚洲人群常合并黏膜下纤维化
+DX-K13.71	DX-K13.21	Adjacent or background leukoplakia is common — biopsy the most erythematous area first	邻近或背景白斑常见——优先活检最红区域
+DX-K13.5	DX-K13.21	Leukoplakia frequently coexists with OSMF and shares the malignant transformation pathway	白斑常与OSMF并存，恶变通路相同
+DX-K13.5	DX-K13.71	Any red area within OSMF needs urgent biopsy — high transformation risk	OSMF内任何红色区域需紧急活检——高恶变风险
+DX-K13.72	DX-K13.21	Differentiate from leukoplakia (biopsy may show lichenoid dysplasia); document if both present	与白斑鉴别（活检可能为苔藓样异型增生）；如二者并存均记录
+DX-K07.2-II	DX-K07.5-FUNC	Class II with mouth breathing or lip incompetence often perpetuated by oral habit — document concurrently	II 类伴口呼吸或唇闭合不全常被口腔不良习惯维持——同时记录
+DX-K07.2-III	DX-K07.0-SKEL	Always determine whether Class III is dental or skeletal (ANB) — affects whether camouflage or surgery is appropriate	III 类必须判定是牙性还是骨性 (ANB)——决定掩饰还是外科
+DX-K07.0-SKEL	DX-K07.2-II	Skeletal jaw discrepancy is typically expressed as Class II or III malocclusion — document both	骨性异常通常表现为 II 类或 III 类错颌——并行记录
+DX-K07.0-SKEL	DX-K07.2-III	Same — record the Angle class manifestation	同上——记录安氏分类表现
+DX-K07.5-FUNC	DX-K07.2-II	Mouth-breathing / tongue thrust often coexist with Class II — manage both	口呼吸 / 吐舌常与 II 类共存——同时处理

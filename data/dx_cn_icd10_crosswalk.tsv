@@ -1,0 +1,81 @@
+dx_id	who_icd10_code	cn_icd10_code	name_en	name_cn	confidence	notes
+DX-K02.0	K02.0	K02.000	Caries limited to enamel (incipient / white-spot lesion)	釉质龋 (早期龋 / 白斑病变)	HIGH	牙釉质龋 = caries limited to enamel
+DX-K02.1	K02.1	K02.100	Caries of dentine	牙本质龋	HIGH	牙本质龋 = caries of dentine
+DX-K02.3	K02.3	K02.300	Arrested dental caries (inactive)	静止龋 (无活力龋)	HIGH	静止龋 = arrested dental caries
+DX-K02.51	K02.51	K02.500	Caries on pit and fissure surface, limited to enamel	窝沟点隙釉质龋	MEDIUM	WHO K02.5 = caries on pit/fissure surface; CN K02.500 (parent) — CN does not split enamel/dentine subtypes that ICD-10-CM K02.51 distinguishes
+DX-K02.7	K02.7	K02.200	Root caries (cementum/dentine of exposed root)	根面龋 (牙根暴露的牙骨质/牙本质)	MEDIUM	Root caries — CN uses K02.200 牙骨质龋 (cementum caries); same clinical entity
+DX-K04.00	K04.00	K04.006	Pulpitis, initial (reversible pulpitis / hyperaemia)	可复性牙髓炎 (牙髓充血)	HIGH	可逆性牙髓炎 = reversible pulpitis
+DX-K04.01	K04.01	K04.007	Pulpitis, acute (irreversible)	急性牙髓炎 (不可复性)	HIGH	不可复性牙髓炎 = irreversible pulpitis
+DX-K04.02	K04.02	K04.000x008	Pulpitis, suppurative (pulp abscess)	化脓性牙髓炎 (牙髓脓肿)	HIGH	增生性牙髓炎 = hyperplastic pulpitis
+DX-K04.03	K04.03	K04.000x007	Pulpitis, chronic (hyperplastic / pulp polyp)	慢性牙髓炎 (增生性/牙髓息肉)	HIGH	溃疡性牙髓炎 = ulcerative pulpitis
+DX-K04.1	K04.1	K04.100	Pulp necrosis	牙髓坏死	HIGH	牙髓坏死 = necrosis of pulp
+DX-K04.4	K04.4	K04.400	Acute apical periodontitis of pulpal origin	急性根尖周炎 (牙髓源性)	HIGH	急性牙髓源性根尖牙周炎 = acute apical periodontitis
+DX-K04.5	K04.5	K04.500	Chronic apical periodontitis (apical granuloma)	慢性根尖周炎 (根尖肉芽肿)	HIGH	慢性根尖牙周炎 = chronic apical periodontitis
+DX-K04.6	K04.6	K04.600	Periapical abscess with sinus	根尖周脓肿伴窦道	HIGH	根尖周脓肿伴有窦道 = periapical abscess with sinus
+DX-K04.7	K04.7	K04.700	Periapical abscess without sinus (acute apical abscess)	根尖周脓肿无窦道 (急性根尖脓肿)	HIGH	根尖周脓肿不伴有窦道 = periapical abscess without sinus
+DX-K05.10	K05.10	K05.100	Chronic gingivitis, plaque-induced	慢性龈炎 (菌斑性)	HIGH	慢性龈炎 = chronic gingivitis (plaque-induced ≈ K05.100x011)
+DX-K05.11	K05.11	K05.106	Chronic gingivitis, non-plaque-induced	慢性龈炎 (非菌斑性)	MEDIUM	脱屑性龈炎 best maps non-plaque desquamative; CN groups under K05.1
+DX-K05.20	K05.20	K05.201	Periodontal abscess (acute periodontitis)	牙周脓肿 (急性牙周炎)	HIGH	牙周脓肿 = periodontal abscess (CN parent K05.2 acute periodontitis)
+DX-K05.30	K05.30	K05.300	Chronic periodontitis, localized	慢性牙周炎 (局限性)	HIGH	慢性牙周炎 — localized form (use scope=per_tooth to distinguish)
+DX-K05.31	K05.31	K05.300	Chronic periodontitis, generalized	慢性牙周炎 (广泛性)	HIGH	慢性牙周炎 — generalized form; same CN code, scope per_mouth
+DX-K06.0	K06.0	K06.000	Gingival recession	牙龈退缩	HIGH	牙龈退缩 = gingival recession
+DX-K06.1	K06.1	K06.100	Gingival enlargement (hyperplasia / overgrowth)	牙龈增生 (增大/过度生长)	HIGH	牙龈增厚 / 牙龈增生 (K06.100x001) = gingival enlargement
+DX-K01.0	K01.0	K01.000	Embedded tooth (failed to erupt without obstruction)	埋伏牙 (无明确阻力的未萌出牙)	HIGH	埋伏牙 = embedded teeth
+DX-K01.1	K01.1	K01.100	Impacted tooth (failed to erupt due to obstruction)	阻生牙 (因阻力未能萌出)	HIGH	阻生牙 = impacted teeth
+DX-K07.2-I	K07.20	K07.200x011	Angle Class I malocclusion (neutral occlusion with crowding/spacing/rotation)	安氏I类错颌畸形 (中性关系伴拥挤/间隙/旋转)	HIGH	错颌畸形安氏I类 = Angle Class I
+DX-K07.2-II	K07.20	K07.200x012	Angle Class II malocclusion (distal occlusion)	安氏II类错颌畸形 (远中关系)	HIGH	错颌畸形安氏II类 = Angle Class II
+DX-K07.2-III	K07.20	K07.200x013	Angle Class III malocclusion (mesial occlusion)	安氏III类错颌畸形 (近中关系)	HIGH	错颌畸形安氏III类 = Angle Class III
+DX-K07.3-LOCAL	K07.30	K07.300x003	Localized tooth position anomaly (single tooth crossbite, ectopic, midline shift)	局部牙位异常 (单牙反颌、错位萌出、中线偏斜)	HIGH	牙齿位置异常 = abnormal tooth position (local)
+DX-K07.0-SKEL	K07.0	K07.100x010	Skeletal jaw discrepancy (anomaly of jaw size or jaw-cranial base relationship)	颌骨发育异常 (颌骨大小或颌-颅底关系异常)	HIGH	错颌畸形骨性III类 (or x008/x009 for skeletal I/II)
+DX-K07.5-FUNC	K07.5	K07.500	Dentofacial functional anomaly (tongue thrust, mouth breathing, lip incompetence)	牙颌功能异常 (吐舌习惯、口呼吸、唇闭合不全)	MEDIUM	K07.5 dentofacial functional anomalies — CN code structure varies
+DX-K07.8-CLEFT	K07.8	K07.012	Cleft lip/palate with orthodontic indication (pre-surgical orthopedics or growth phase tx)	唇腭裂伴正畸适应证 (术前矫形或生长期治疗)	MEDIUM	唇腭裂术后颌骨发育不全 — only post-surgical entry; pre-surgical cleft anchored in Q35-Q37 (chromosomal chapter)
+DX-K07.6-PARAFUNC	K07.6	K07.600	Parafunctional habits (bruxism, clenching)	异常咀嚼习惯 (磨牙症、紧咬牙)	LOW	K07.6 TMJ disorders — bruxism (parafunction) better mapped to F45.8 or M62.838; CN K07.6 codes focus on TMJ joint pathology
+DX-K08.1-SINGLE	K08.119	K08.104	Single tooth loss (one isolated edentulous site)	单颗牙缺失 (一处孤立缺牙区)	HIGH	牙列部分缺失 (single tooth gap)
+DX-K08.1-MULTI	K08.119	K08.104	Multiple adjacent tooth loss (partial edentulism, span ≥2)	多颗相邻牙缺失 (部分牙列缺损，≥2 颗连续)	HIGH	牙列部分缺失 (multiple adjacent) — same CN code, span differs
+DX-K08.1-COMPLETE	K08.101	K08.101	Complete edentulism (full arch or both arches)	全口牙缺失 (单颌或双颌全部缺失)	HIGH	单颌牙列缺失 = edentulism of one jaw
+DX-K08.130	K08.20	K08.203	Atrophy of edentulous alveolar ridge (bone-volume deficit, implant planning issue)	无牙颌牙槽嵴萎缩 (骨量不足，种植规划问题)	HIGH	牙槽嵴萎缩 = alveolar ridge atrophy
+DX-K10.3	K10.3	K10.302	Alveolar osteitis (dry socket) — post-extraction complication	牙槽炎 (干槽症) — 拔牙后并发症	HIGH	干槽症 = dry socket (CN parent K10.300 = alveolitis)
+DX-K12.0	K12.0	K12.002	Recurrent aphthous stomatitis (RAS / canker sores)	复发性口腔溃疡 (复发性阿弗他溃疡)	HIGH	口腔阿弗他溃疡 = oral aphthous ulcer (parent K12.000 复发性)
+DX-K12.2	K12.2	K12.200	Cellulitis and abscess of mouth (oral cellulitis, fascial space infection)	口腔蜂窝织炎与脓肿	HIGH	口蜂窝织炎和脓肿 = cellulitis and abscess of mouth
+DX-K12.3	K12.3	K12.100x012	Oral mucositis (chemotherapy / radiation-induced)	口腔黏膜炎 (化疗/放疗诱发)	MEDIUM	K12.3 mucositis (chemo/radiation) — CN catalogue uses 药物性口炎/创伤性溃疡 family
+DX-K13.0	K13.0	K13.014	Cheilitis (lip inflammation — angular, exfoliative, contact)	唇炎（口角炎、剥脱性、接触性）	HIGH	口角炎 = angular cheilitis
+DX-K13.21	K13.21	K13.203	Leukoplakia of oral mucosa (oral potentially malignant disorder)	口腔白斑 (口腔潜在恶性病变)	HIGH	口腔白斑 = oral leukoplakia
+DX-K13.71	K13.71	K13.200x007	Erythroplakia (red patch — high-risk oral potentially malignant disorder)	红斑 (口腔红斑——高危潜在恶性病变)	HIGH	口腔黏膜红斑 = erythroplakia of oral mucosa (CN groups under K13.2)
+DX-K13.5	K13.5	K13.500	Oral submucous fibrosis (OSMF / OSF)	口腔黏膜下纤维化 (OSMF)	HIGH	口腔黏膜下纤维化 = oral submucous fibrosis
+DX-K13.72	K13.72		Oral lichen planus (OLP)	口腔扁平苔藓 (OLP)	NONE	Oral lichen planus → CN ICD-10 L43.x (outside K-chapter catalogue scope)
+DX-S02.5-CR-UNCOMP	S02.50		Uncomplicated crown fracture (enamel ± dentin, pulp not exposed)	未累及牙髓的冠折 (釉质 ± 牙本质，未露髓)	NONE	Trauma → ICD-10 S02/S03 chapter, not in K-chapter catalogue
+DX-S02.5-CR-COMP	S02.51		Complicated crown fracture (pulp exposed)	累及牙髓的冠折 (露髓)	NONE	Trauma → ICD-10 S02 chapter
+DX-S02.5-CR-ROOT	S02.52		Crown-root fracture (involves crown and root)	冠根折 (累及冠部和根部)	NONE	Trauma → ICD-10 S02 chapter
+DX-S02.5-ROOT	S02.53		Root fracture (apical / middle / cervical third)	根折 (根尖/中/颈段)	NONE	Trauma → ICD-10 S02 chapter
+DX-S03.2-LUX-MILD	S03.20		Mild luxation (concussion or subluxation — no displacement)	轻度脱位 (震荡或半脱位 — 无明显移位)	NONE	Trauma → ICD-10 S03 chapter
+DX-S03.2-LUX-MOD	S03.21		Moderate luxation (extrusive or lateral)	中度脱位 (伸长性或侧方脱位)	NONE	Trauma → ICD-10 S03 chapter
+DX-S03.2-LUX-SEV	S03.22		Intrusive luxation (tooth driven into alveolus)	挤入性脱位 (牙齿挤入牙槽窝)	NONE	Trauma → ICD-10 S03 chapter
+DX-S03.2-AVUL	S03.23		Avulsion (complete displacement out of socket) — TIME-CRITICAL	完全撕脱性脱位 (牙齿完全脱出牙槽窝) — 时效关键	NONE	Trauma → ICD-10 S03 chapter
+DX-M26.6-MYO	M26.69		Myofascial pain (TMD, muscle origin)	肌筋膜疼痛 (颞下颌肌源性)	NONE	TMD myalgia → ICD-10 M26 / K07.6; outside K-chapter catalogue
+DX-M26.6-ARTHR	M26.62		TMJ arthralgia (joint pain, including OA)	颞下颌关节痛 (含骨关节病)	NONE	TMJ arthralgia → ICD-10 M26 / K07.6
+DX-M26.6-DDWR	M26.62		Disc displacement with reduction (clicking, returns)	可复性盘移位 (开口弹响、可复位)	NONE	Disc displacement with reduction → M26 / K07.6
+DX-M26.6-DDWOR	M26.63		Disc displacement without reduction (closed lock)	不可复性盘移位 (闭锁)	NONE	Disc displacement without reduction → M26 / K07.6
+DX-K03.0	K03.0	K03.000	Excessive attrition (tooth-to-tooth wear)	牙磨耗 (牙-牙接触性磨损)	HIGH	牙磨耗 = attrition
+DX-K03.1	K03.1	K03.100	Abrasion of teeth (mechanical, non-tooth contact)	牙磨损 (机械性，非牙-牙接触)	HIGH	牙磨损 = abrasion
+DX-K03.2	K03.2	K03.200	Erosion of teeth (acid-induced, non-bacterial)	牙酸蚀症 (酸性侵蚀，非细菌性)	HIGH	牙酸蚀 = erosion
+DX-K03.3	K03.3	K03.300	Pathological resorption of teeth (internal or external)	病理性牙吸收 (内吸收或外吸收)	HIGH	病理性牙吸收 = pathological resorption
+DX-K03.81	K03.81	K03.800x011	Cracked tooth syndrome	牙隐裂综合征	MEDIUM	牙隐裂 — CN K03.8 牙体硬组织其他疾患 family; x011 used for cracked-tooth subtype where available
+DX-K14.0	K14.0	K14.000	Glossitis (inflammation of the tongue)	舌炎	HIGH	舌炎
+DX-K14.1	K14.1	K14.100	Geographic tongue (benign migratory glossitis)	地图舌 (良性迁移性舌炎)	HIGH	地图舌 (良性迁移性舌炎)
+DX-K14.3	K14.3	K14.300	Hypertrophy of tongue papillae (hairy / black hairy tongue)	舌乳头肥大 (毛舌 / 黑毛舌)	HIGH	舌乳头肥大 (毛舌)
+DX-K14.6	K14.6	K14.600	Burning mouth syndrome (glossodynia)	口腔灼痛综合征 (灼口综合征)	HIGH	灼口综合征 / 舌痛
+DX-K00.0-HYPO	K00.0	K00.000	Hypodontia / oligodontia / anodontia (congenitally missing teeth)	先天缺牙 (少牙畸形 / 无牙畸形)	HIGH	无牙症 / 少牙畸形 (K00.000x003) / 先天缺牙 (K00.000x004)
+DX-K00.1	K00.1	K00.100	Supernumerary teeth (extra teeth, e.g., mesiodens)	额外牙 (多生牙，如正中额外牙)	HIGH	额外牙 (含正中额外牙 K00.101)
+DX-K00.3	K00.3	K00.300	Dental fluorosis (mottled enamel)	氟斑牙 (釉质斑釉)	HIGH	氟斑牙 (斑釉牙)
+DX-K00.4-MIH	K00.40	K00.400	Molar-incisor hypomineralization (MIH)	磨牙-切牙釉质矿化不全 (MIH)	MEDIUM	K00.4 牙形成障碍 parent; CN catalogue does not split MIH separately
+DX-K00.5-AI	K00.50	K00.500	Amelogenesis imperfecta (AI)	釉质发育不全 (AI)	HIGH	釉质发育不全 (Witkop)
+DX-K00.5-DI	K00.50	K00.500	Dentinogenesis imperfecta (DI)	牙本质发育不全 (DI)	MEDIUM	K00.5 hereditary structural disturbances — CN catalogue groups AI and DI together under K00.500
+DX-K04.8-RADICULAR	K04.8	K04.801	Radicular cyst (apical inflammatory cyst)	根尖周囊肿 (根尖炎性囊肿)	HIGH	根尖囊肿 = radicular / periapical cyst
+DX-K09.0-DENTIGEROUS	K09.0	K09.000	Dentigerous cyst (follicular cyst around unerupted crown)	含牙囊肿 (滤泡囊肿，围绕未萌出牙冠)	HIGH	含牙囊肿 = dentigerous (follicular) cyst
+DX-K09.0-OKC	K09.0	K09.000x002	Odontogenic keratocyst (OKC) — high recurrence; Gorlin syndrome if multiple	牙源性角化囊肿 (OKC) — 复发率高；多发提示 Gorlin 综合征	MEDIUM	K09.0 parent or specific OKC subtype where catalogued; WHO 2017 reclassified back to cyst
+DX-K09.1-NASOPALATINE	K09.1	K09.100	Nasopalatine duct cyst (incisive canal cyst)	鼻腭管囊肿 (切牙管囊肿)	HIGH	鼻腭管囊肿 (切牙管囊肿) = nasopalatine duct cyst
+DX-K11.7	K11.7	K11.700	Xerostomia / salivary gland hypofunction	口干症 / 唾液腺功能减退	HIGH	口干症 = xerostomia
+DX-K11.6	K11.6	K11.600	Mucocele (minor salivary gland extravasation cyst)	黏液囊肿 (小唾液腺外渗性囊肿)	HIGH	黏液囊肿 = mucocele
+DX-K11.5	K11.5	K11.500	Sialolithiasis (salivary gland stone)	涎石病 (唾液腺结石)	HIGH	涎石病 = sialolithiasis
+DX-K11.2	K11.2	K11.200	Sialadenitis (inflammation of salivary gland)	唾液腺炎	HIGH	唾液腺炎 = sialadenitis
+DX-K11.8-RANULA	K11.8	K11.800	Ranula (sublingual gland mucocele in floor of mouth)	舌下囊肿 (口底舌下腺黏液囊肿)	MEDIUM	K11.8 other salivary disease; ranula often K11.800x extension where available
