@@ -5,7 +5,7 @@ A **diagnosis-first** dental clinical decision support pilot. Single-file intera
 
 以**诊断为入口**的牙科决策支持试点。单文件交互演示，全部逻辑在浏览器本地运行，无需后端服务。
 
-**👉 Live demo: https://ycycycycyc.github.io/dental-cds-v2/**
+**👉 Live demo:  https://ycycycycyc.github.io/dental-cds-v2.4/**
 
 ---
 
